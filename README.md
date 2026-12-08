@@ -31,6 +31,10 @@ Windows 11 + VS Code で使っている Claude Code の設定から、誰でも�
 | skill-reviewer | スキルの抜けや危険な点を点検する |
 | readonly-researcher | 書き込みをせずに調べ物をする |
 
+## Codex で使う場合
+
+下の説明はClaude Code用です。Codexの場合は [codex/README.md](codex/README.md) を読んでください。**Claude Code用のフックはCodexに入れないでください。** 確認が必要な削除が、そのまま実行されます。
+
 ## 使い方
 
 必要なファイルを `~/.claude/` の同じ名前のフォルダにコピーします。`CLAUDE.md` は丸ごと置き換えず、欲しい項目を自分の指示に書き足してください。
